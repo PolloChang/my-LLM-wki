@@ -7,4 +7,5 @@
 
 ## Referance
 
-* [obsidian-wiki](https://github.com/Ar9av/obsidian-wiki) 進行修改
+* [obsidian-wiki](https://github.com/Ar9av/obsidian-wiki)
+* [infranodus/skills](https://github.com/infranodus/skills.git)
